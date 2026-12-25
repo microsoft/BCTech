@@ -1,0 +1,33 @@
+name: Validate agent plugins
+
+on:
+  pull_request:
+    paths:
+      - ".claude-plugin/**"
+      - ".github/plugin/**"
+      - ".github/workflows/validate-plugins.yml"
+      - "plugins/**"
+  push:
+    branches: [master]
+    paths:
+      - ".claude-plugin/**"
+      - ".github/plugin/**"
+      - ".github/workflows/validate-plugins.yml"
+      - "plugins/**"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate packaging and mocked submission
+        run: python -m unittest discover -s plugins/tests -v
