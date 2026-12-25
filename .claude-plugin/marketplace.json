@@ -1,0 +1,14 @@
+{
+  "name": "bctech",
+  "description": "Business Central agent plugins and skills.",
+  "owner": {
+    "name": "Microsoft"
+  },
+  "plugins": [
+    {
+      "name": "bc-ext-advisor",
+      "description": "Prepare Business Central extensibility requests for microsoft/BCApps.",
+      "source": "./plugins/bc-ext-advisor"
+    }
+  ]
+}

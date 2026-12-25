@@ -1,0 +1,15 @@
+{
+  "name": "bc-ext-advisor",
+  "version": "0.1.0",
+  "description": "Prepare Business Central extensibility requests and submit them only after explicit approval.",
+  "author": {
+    "name": "Microsoft"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/microsoft/bctech",
+  "keywords": [
+    "business-central",
+    "al",
+    "extensibility"
+  ]
+}

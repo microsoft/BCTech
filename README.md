@@ -5,5 +5,10 @@ In the Business Central development team, we are passionate about technology. If
 In the R&D team, we work hard for each release to implement new features to make this product great, but if you are a developer, you know that there are a lot of other things happening in the process. We do prototypes, investigate new technologies, set some intricate experiments to test performance, try out new processes and more. Most of this work never makes it out of the four walls of Microsoft and we realized that some of it might be of value to you, the members of the tech community. So instead of keeping all this good stuff for ourselves, we have decided to share.
 Don't hesitat to provide feedback, comments and opinions but also let us know what you want to hear about.
 
+# Agent plugins
+
+See [Business Central agent plugins](plugins/README.md) for the plugin marketplace,
+including the BC Extensibility Advisor, installation, and updates.
+
 # Notice
 This project has adopted the [Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/). For more information see the [Code of Conduct FAQ](https://opensource.microsoft.com/codeofconduct/faq/) or contact opencode@microsoft.com with any additional questions or comments.
